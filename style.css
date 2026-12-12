@@ -1,0 +1,107 @@
+
+/* General Style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1faee;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* Form Container */
+form {
+    background-color: white;
+    width: 60%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #1d3557;
+}
+
+p {
+    text-align: center;
+    color: #457b9d;
+}
+
+/* Section Headings */
+h2 {
+    color: #457b9d;
+    font-size: 20px;
+    border-bottom: 2px solid #a8dadc;
+    padding-bottom: 8px;
+}
+
+/* Labels */
+label {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #1d3557;
+    font-weight: bold;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #a8dadc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Focus Effect */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid #457b9d;
+}
+
+/* Radio Buttons */
+input[type="radio"] {
+    accent-color: #457b9d;
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+}
+
+/* Buttons */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* Confirm Button */
+button[type="submit"] {
+    background-color: #e63946;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: #c92f3b;
+}
+
+/* Reset Button */
+button[type="reset"] {
+    background-color: #a8dadc;
+    color: #1d3557;
+}
+
+button[type="reset"]:hover {
+    background-color: #8ecbd0;
+}
